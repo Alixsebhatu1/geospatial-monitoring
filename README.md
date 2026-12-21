@@ -20,20 +20,43 @@ My technical interests include geospatial data science, Earth observation, resto
 
 ## Featured Projects
 
-### 1. REDD+ Monitoring and Reporting Information System
+ Geospatial REDD+ Restoration Monitoring and Assessment
 
-Technologies: Python | FastAPI | PostgreSQL | SQL | REST API | Excel
+Technologies: Google Earth Engine | QGIS | Python | JavaScript | Sentinel-2 | Remote Sensing
 
-Designed and developed a web-based REDD+ monitoring and reporting information system to support structured data submission, validation, database management and institutional reporting.
+Developed a geospatial monitoring workflow to assess vegetation conditions and restoration progress across REDD+ restoration sites in the Amhara Region, Ethiopia.
 
 Key technical components:
-- FastAPI-based backend architecture.
-- PostgreSQL relational database.
-- Excel-based reporting and data ingestion.
-- Automated data validation and quality control.
-- Role-based access and user management.
-- Reporting review and approval workflow.
-- Structured monitoring information management.
+- Restoration-site spatial data preparation and quality assurance.
+- Sentinel-2 satellite imagery processing.
+- Baseline and current-period NDVI assessment.
+- Vegetation-condition classification.
+- Temporal NDVI change detection.
+- Site-level spatial statistics and data integration.
+- Batch processing and raster export.
+- GIS visualization and monitoring map production.
+
+Project objective: Develop reproducible geospatial evidence to support restoration monitoring, vegetation-condition assessment and REDD+ investment decision-making.
+
+## Professional Experience
+
+Regional REDD+ Investment Program Coordination Unit
+
+- Experience in REDD+ monitoring, reporting and verification.
+- Geospatial data management and restoration monitoring.
+- Technical coordination and institutional reporting.
+- Capacity development and mentoring of 30 woreda coordinators.
+- Training and stakeholder engagement involving more than 12,900 participants.
+
+## Areas of Professional Interest
+
+- Geospatial Data Science
+- Forest Landscape Restoration Monitoring
+- Remote Sensing and Earth Observation
+- Machine Learning for Environmental Applications
+- Spatial Data Infrastructure and Interoperability
+- Forest Monitoring, Reporting and Verification
+- Nature-based Solutions and Climate Change Mitigation
 
 Project objective: Improve the efficiency, consistency, transparency and traceability of REDD+ monitoring and reporting.
 
