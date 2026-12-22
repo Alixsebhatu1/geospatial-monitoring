@@ -62,6 +62,10 @@ Project objective: Improve the efficiency, consistency, transparency and traceab
 
 Screen shoot of 2025 of NDV of values <0.3 Non vegitation and 0.3 above vegitation cover of South wollo, Ethiopia
 <img width="929" height="367" alt="image" src="https://github.com/user-attachments/assets/c484294f-a3ab-4966-b4f5-eeaa16929a6b" />
+<img width="929" height="458" alt="Map_GEE_Around Hayike" src="https://github.com/user-attachments/assets/ea08416f-1573-407d-aeb2-6fb301a120e4" />
+<img width="1045" height="451" alt="PiChart_vegitation cover" src="https://github.com/user-attachments/assets/b2d68b58-75cd-4c4c-8080-9c4533aed248" />
+
+
 
 ## Portfolio and Contact
 
